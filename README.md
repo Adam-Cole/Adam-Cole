@@ -29,7 +29,7 @@ Designed, developed, and deployed a website for a charitable organization, provi
 
 This project provided valuable hands-on experience with client requirements, third-party API integration, production deployment, and ongoing website maintenance.
 
-→ [Link](https://angie-woon-hope-society-website-wpnh.onrender.com/)
+→ [Website link (awaiting client action to go fully live)](https://angie-woon-hope-society-website-wpnh.onrender.com/)
 
 <!-- Add live website and repository links here -->
 
