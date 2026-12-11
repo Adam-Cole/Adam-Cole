@@ -48,7 +48,7 @@ An independently developed science fiction survival game inspired by *The Oregon
 
 Currently developing a fully playable text-based experience before transitioning to a graphical version.
 
-**Status:** Active development
+**Status:** Active development (Not public)
 
 <!-- Add repository link and screenshots here -->
 
