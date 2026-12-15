@@ -10,6 +10,15 @@ I'm particularly interested in software engineering, data analytics, artificial 
 
 I'm currently seeking opportunities where I can contribute to a collaborative team, continue developing my technical skills, and help build meaningful technology.
 
+## Software Engineering Portfolio
+
+My software engineering portfolio provides a more detailed
+look at my projects, including technical documentation,
+software architecture, engineering decisions, development
+history, testing, and playable software releases.
+
+[![View Portfolio](https://img.shields.io/badge/View-Software_Engineering_Portfolio-0969DA?style=for-the-badge&logo=github)](https://github.com/Adam-Cole/software-engineering-portfolio)
+
 ---
 
 ## Featured Projects
@@ -29,43 +38,101 @@ Designed, developed, and deployed a website for a charitable organization, provi
 
 This project provided valuable hands-on experience with client requirements, third-party API integration, production deployment, and ongoing website maintenance.
 
-→ [Website link (awaiting client action to go fully live)](https://angie-woon-hope-society-website-wpnh.onrender.com/)
+#### Project Links
 
-<!-- Add live website and repository links here -->
+- [Website Preview](https://angie-woon-hope-society-website-wpnh.onrender.com/)
+- [Software Engineering Portfolio](https://github.com/Adam-Cole/software-engineering-portfolio)
 
-### Star Frontier – Space Exploration and Survival Game
+**Status:** Developed and deployed; awaiting final client
+actions for full production operation.
 
-**C++ · Object-Oriented Programming · Game Systems Design**
+The project demonstrates practical experience with
+real-world client requirements, full-stack development,
+third-party payment integration, cloud deployment,
+and ongoing application maintenance.
 
-An independently developed science fiction survival game inspired by *The Oregon Trail*, in which players manage a spacecraft and its resources while attempting to reach a distant frontier destination.
+### Star Frontier – Interstellar Survival and Exploration Game
 
-- Object-oriented architecture for spacecraft and expedition management.
-- Resource consumption, inventory management, and cargo capacity systems.
-- Credit-based purchasing and expedition preparation.
-- Ship damage, repair, and resource warning systems.
-- Player-driven decision-making and expedition failure conditions.
-- Modular design intended to support future exploration, randomized encounters, and graphical interfaces.
+**C++17 · Object-Oriented Programming · Software Architecture · JSON**
 
-Currently developing a fully playable text-based experience before transitioning to a graphical version.
+![Status](https://img.shields.io/badge/Status-Active_Development-orange)
+![Release](https://img.shields.io/badge/Release-v0.3.0--alpha-green)
+![Platform](https://img.shields.io/badge/Platform-Windows-blue)
 
-**Status:** Active development (Not public)
+Star Frontier is an original science-fiction survival and
+exploration game inspired by *The Oregon Trail*, in which
+players command a spacecraft, manage resources, explore
+uncharted space, and navigate the dangers of an interstellar
+expedition.
 
-<!-- Add repository link and screenshots here -->
+Developed independently from the ground up, the project
+demonstrates practical software engineering through the
+design, implementation, testing, documentation, and
+distribution of a complex software application.
+
+#### Technical Highlights
+
+- Modular object-oriented software architecture.
+- Data-driven procedural encounters using JSON.
+- Weighted randomized encounter and outcome selection.
+- Dynamic trading markets and resource economies.
+- Resource management and cargo capacity validation.
+- Variable propulsion speeds and automated navigation.
+- Hull damage, repair, and emergency survival systems.
+- Persistent application state through JSON serialization.
+- Defensive programming and transaction validation.
+- Interactive navigation and real-time input prototyping.
+- Iterative playtesting, debugging, and gameplay balancing.
+- Software packaging, versioning, and release management.
+
+#### Playable Development Build
+
+The first public playable alpha was released on
+December 15, 2026.
+
+[![Download Star Frontier](https://img.shields.io/badge/Download-Star_Frontier-2EA44F?style=for-the-badge&logo=github)](https://github.com/Adam-Cole/software-engineering-portfolio/releases/tag/star-frontier-v0.3.0-alpha)
+
+#### Technical Documentation
+
+- [Project Overview](https://github.com/Adam-Cole/software-engineering-portfolio/tree/main/independent-projects/star-frontier)
+- [Development Log](https://github.com/Adam-Cole/software-engineering-portfolio/blob/main/independent-projects/star-frontier/DEVLOG.md)
+- [Engineering Documentation](https://github.com/Adam-Cole/software-engineering-portfolio/tree/main/independent-projects/star-frontier/docs)
+- [Gameplay Screenshots](https://github.com/Adam-Cole/software-engineering-portfolio/tree/main/independent-projects/star-frontier/screenshots)
+
+**Status:** Active development — Public playable alpha
+
+The underlying source code remains proprietary.
+Technical documentation, development history, and playable
+development builds are publicly available.
+
+The long-term objective is to establish a complete
+console-based experience before transitioning to a
+graphical implementation.
 
 ### Customer Contact Optimization
 
 **Python · Pandas · Scikit-learn · Machine Learning**
 
-Developed a machine learning solution to identify profitable customer contact opportunities while minimizing unnecessary marketing expenses.
+Developed a machine learning solution to identify
+profitable customer contact opportunities while minimizing
+unnecessary marketing expenses.
 
-- Implemented and compared K-Nearest Neighbours, Logistic Regression, Decision Trees, and Random Forest classifiers.
+- Implemented and compared K-Nearest Neighbours,
+  Logistic Regression, Decision Trees, and Random Forest
+  classifiers.
 - Developed preprocessing and classification pipelines.
-- Evaluated predictive performance alongside business profitability.
-- Applied probability thresholds to optimize customer contact decisions.
+- Evaluated predictive performance alongside business
+  profitability.
+- Applied probability thresholds to optimize customer
+  contact decisions.
+- Identified Random Forest as the most profitable model
+  under the evaluated business assumptions.
 
-The project demonstrated how machine learning can support practical, financially informed business decisions.
+**Project Result:** Achieved an estimated profit of
+approximately $18,259 under the project's simulated
+marketing conditions.
 
-→ [View Repository](https://github.com/Adam-Cole/customer-contact-optimization)
+[View Repository](https://github.com/Adam-Cole/customer-contact-optimization)
 
 ### ETL and Data Mining Analytics
 
@@ -139,6 +206,41 @@ Implemented spellchecking functionality using both imperative and functional pro
 - Proper noun and pluralization handling.
 
 → [View Repository](https://github.com/Adam-Cole/COMP-3649-Project)
+
+### Linux Shell Implementation
+
+**C · Linux · Systems Programming · Operating Systems**
+
+Developed a custom Linux command-line shell using
+low-level system calls.
+
+- Process creation and execution.
+- Inter-process communication through pipes.
+- Multi-stage command pipelines.
+- Input and output redirection.
+- Background process execution.
+- Process synchronization and termination handling.
+
+The project demonstrates an understanding of operating
+system fundamentals, process management, file descriptors,
+and low-level software development.
+
+### Database Transaction Logging and Recovery
+
+**Python · Database Systems · Transaction Management**
+
+Developed a database transaction simulation exploring
+logging, failure handling, and rollback mechanisms.
+
+- Transaction journal implementation.
+- Simulated transaction failures.
+- Transaction rollback and recovery.
+- Failure reason tracking.
+- Structured reporting and Excel export.
+
+The project demonstrates an understanding of database
+reliability, data integrity, transaction management,
+and recovery mechanisms.
 
 ---
 
